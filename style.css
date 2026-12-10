@@ -1,4 +1,4 @@
-:root {
+root {
     --bg-color: #ffffff;
     --text-color: #333;
     --control-bg: rgba(255, 255, 255, 0.75);
@@ -116,6 +116,7 @@ html {
 input[type="range"] {
     width: 100%;
     cursor: pointer;
+    accent-color: var(--primary-color);
 }
 
 /* Color Presets */
@@ -160,6 +161,7 @@ input[type="checkbox"] {
     margin-right: 8px;
     transform: scale(1.2);
     cursor: pointer;
+    accent-color: var(--primary-color);
 }
 
 #hide-controls-btn {
