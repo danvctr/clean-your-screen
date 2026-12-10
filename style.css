@@ -2,7 +2,7 @@
     --bg-color: #ffffff;
     --text-color: #333;
     --control-bg: rgba(255, 255, 255, 0.75);
-    --primary-color: #007bff;
+    --primary-color: #3B00C8;
 }
 
 * {
@@ -175,7 +175,7 @@ input[type="checkbox"] {
 }
 
 #hide-controls-btn:hover {
-    background-color: #0056b3;
+    background-color: #4E49C7;
 }
 
 /* Hidden Cursor */
